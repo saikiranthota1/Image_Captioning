@@ -39,9 +39,10 @@ project-root/
 
 ## ⚡ Setup Instructions
 
-1. **Clone the repository**:
+
 
 ```bash
+1. Clone the repository
 git clone https://github.com/saikiranthota1/Image_Captioning.git
 cd Image_captioning
 
@@ -70,5 +71,6 @@ streamlit run app.py
 
 
 The app will open in your browser (default http://localhost:8501).
+
 
 Upload an image to generate a caption.
